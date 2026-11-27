@@ -8,7 +8,7 @@ const RetiroPrimavera = () => {
         w-full
         py-16 sm:py-20
         px-4 sm:px-6
-        bg-[var(--color-primary-07)]
+        bg-[var(--color-muted-soft)]
       "
     >
       <div className="max-w-5xl mx-auto">
@@ -97,7 +97,7 @@ const RetiroPrimavera = () => {
               pointer-events-none
               absolute inset-0
               rounded-[inherit]
-              shadow-[inset_0_0_14px_4px_var(--color-primary-07)]
+              shadow-[inset_0_0_14px_4px_var(--color-muted-soft)]
             "
           />
         </div>
