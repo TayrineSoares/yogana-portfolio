@@ -12,7 +12,7 @@ const RetiroPrimavera = () => {
       "
     >
       <div className="max-w-5xl mx-auto">
-        <div className="relative overflow-hidden rounded-2xl">
+        <div className="relative overflow-hidden rounded-[2rem]">
           <img
             src={retiroImg}
             alt="Retiro de Primavera — natureza na serra mineira"
@@ -34,7 +34,7 @@ const RetiroPrimavera = () => {
             "
           >
             <div className="p-10 lg:p-14 max-w-lg">
-              <div className="inline-flex flex-col items-end mb-4">
+              <div className="inline-flex flex-col items-end mb-6">
                 <h2
                   className="
                     font-[var(--font-display)]
@@ -61,8 +61,6 @@ const RetiroPrimavera = () => {
                   Abril · 2027
                 </p>
               </div>
-
-              <div className="w-10 h-px bg-[var(--color-accent)] opacity-40 mb-6" />
 
               <p
                 className="
@@ -92,6 +90,16 @@ const RetiroPrimavera = () => {
               </p>
             </div>
           </div>
+
+          <div
+            aria-hidden
+            className="
+              pointer-events-none
+              absolute inset-0
+              rounded-[inherit]
+              shadow-[inset_0_0_14px_4px_var(--color-primary-07)]
+            "
+          />
         </div>
 
         {/* Mobile: text below the photo */}
@@ -114,14 +122,12 @@ const RetiroPrimavera = () => {
               tracking-[0.3em]
               uppercase
               font-medium
-              mb-4
+              mb-6
               text-[var(--color-accent)]
             "
           >
             Abril · 2027
           </p>
-
-          <div className="w-10 h-px bg-[var(--color-accent)] opacity-40 mx-auto mb-6" />
 
           <p className="text-sm leading-relaxed opacity-70 mb-6">
             Em meio à natureza da serra mineira, nossos retiros são um convite a
